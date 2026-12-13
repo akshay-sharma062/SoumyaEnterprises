@@ -1,0 +1,65 @@
+/* ==========================================================================
+   SOUMYA ENTERPRISES — Animations & Motion System
+   Respects prefers-reduced-motion
+   ========================================================================== */
+
+@keyframes scrollSlide {
+  0% { transform: translateX(-100%); }
+  50% { transform: translateX(0); }
+  100% { transform: translateX(100%); }
+}
+
+@keyframes fabEnter {
+  0% {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fab-btn {
+  animation: fabEnter 0.6s var(--ease-out) both;
+}
+.fab-btn:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+/* Subtle metallic sheen on primary buttons */
+.btn-primary {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-primary::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.24), transparent);
+  transition: left 0.6s var(--ease-out);
+}
+
+.btn-primary:hover::after {
+  left: 140%;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .hero-bg-img {
+    transform: none !important;
+  }
+}
+

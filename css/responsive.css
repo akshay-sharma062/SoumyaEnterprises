@@ -1,0 +1,144 @@
+/* ==========================================================================
+   SOUMYA ENTERPRISES — Responsive Breakpoints
+   Desktop | Laptop | Tablet | Mobile | Hindi Wrapping
+   ========================================================================== */
+
+@media (max-width: 1100px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .why-grid,
+  .edu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .benefits-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2.25rem;
+  }
+  .hero-float-1,
+  .hero-float-2 {
+    display: none;
+  }
+}
+
+@media (max-width: 920px) {
+  .nav-links {
+    display: none;
+  }
+  .menu-toggle {
+    display: inline-flex;
+  }
+  .intro-grid,
+  .about-story-grid,
+  .contact-grid,
+  .modal-dialog,
+  .positioning-inner,
+  .bolt-feature-grid,
+  .comparison-grid,
+  .story-grid,
+  .flagship-layout {
+    grid-template-columns: 1fr;
+  }
+  .about-owner-card {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  .modal-image-col {
+    min-height: 240px;
+    max-height: 300px;
+  }
+  .hero-meta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .scroll-indicator {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  :root {
+    --nav-height: 70px;
+  }
+  .brand-logo img {
+    height: 36px;
+  }
+  .nav-right {
+    gap: 0.75rem;
+  }
+  .lang-btn {
+    padding: 0.34rem 0.55rem;
+    font-size: 0.7rem;
+  }
+  .products-grid,
+  .why-grid,
+  .edu-grid,
+  .benefits-grid,
+  .flagship-details-grid,
+  .form-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .cta-band-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+  .cta-band-actions .btn {
+    width: 100%;
+  }
+  .hero {
+    min-height: 92svh;
+  }
+  .hero-content {
+    padding: 2.25rem 0 7.5rem;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+  .hero-meta-items {
+    gap: 1.25rem 1.75rem;
+  }
+  .product-actions {
+    grid-template-columns: 1fr;
+  }
+  .modal-content-col {
+    padding: 1.5rem;
+  }
+  .floating-actions {
+    bottom: 1rem;
+    right: 1rem;
+    left: auto;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.55rem;
+  }
+  .fab-btn {
+    padding: 0.65rem 0.95rem 0.65rem 0.78rem;
+    font-size: 0.76rem;
+  }
+  .fab-btn svg {
+    width: 17px;
+    height: 17px;
+  }
+  .footer-bottom {
+    padding-bottom: 4.5rem;
+  }
+}
+
+@media (max-width: 390px) {
+  .brand-logo img {
+    height: 32px;
+  }
+  .fab-btn {
+    padding: 0.6rem 0.82rem 0.6rem 0.7rem;
+    font-size: 0.72rem;
+  }
+}
+

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 56" fill="none" role="img" aria-label="Soumya Enterprises">
+  <!-- Geometric rebar coupler emblem -->
+  <g transform="translate(2, 6)">
+    <!-- Left rebar line -->
+    <rect x="0" y="18" width="12" height="8" rx="1" fill="#F2F0EC"/>
+    <!-- Precision coupler sleeve (hex/chamfered octagon silhouette) -->
+    <polygon points="10,9 32,9 36,13 36,31 32,35 10,35 6,31 6,13" stroke="#D96B27" stroke-width="2.5" fill="none"/>
+    <!-- Inner interlock core -->
+    <line x1="15" y1="15" x2="15" y2="29" stroke="#F2F0EC" stroke-width="2"/>
+    <line x1="21" y1="13" x2="21" y2="31" stroke="#D96B27" stroke-width="2.5"/>
+    <line x1="27" y1="15" x2="27" y2="29" stroke="#F2F0EC" stroke-width="2"/>
+    <!-- Right rebar line -->
+    <rect x="30" y="18" width="12" height="8" rx="1" fill="#F2F0EC"/>
+  </g>
+  <!-- Primary Wordmark -->
+  <text x="58" y="30" fill="#F5F3EF" font-family="'Space Grotesk', 'Barlow', 'Segoe UI', Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="3.5">SOUMYA</text>
+  <!-- Accent hairline -->
+  <rect x="58" y="35.5" width="32" height="2" fill="#D96B27"/>
+  <!-- Secondary Wordmark -->
+  <text x="98" y="45" fill="#B6B2AB" font-family="'Inter', 'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="5.2">ENTERPRISES</text>
+</svg>
+
