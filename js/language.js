@@ -319,7 +319,7 @@ window.SOUMYA_I18N = {
     /* Floating Buttons */
     fabCall: 'Call Us',
     fabWhatsapp: 'WhatsApp',
-    fabCallAria: 'Call Soumya Enterprises at 9929046909',
+    fabCallAria: 'Call Soumya Enterprises at 9116165942',
     fabWhatsappAria: 'Chat with Soumya Enterprises on WhatsApp'
   },
 
@@ -638,7 +638,7 @@ window.SOUMYA_I18N = {
     /* Floating Buttons */
     fabCall: 'कॉल करें',
     fabWhatsapp: 'व्हाट्सऐप',
-    fabCallAria: 'सौम्या एंटरप्राइजेज को 9929046909 पर कॉल करें',
+    fabCallAria: 'सौम्या एंटरप्राइजेज को 9116165942 पर कॉल करें',
     fabWhatsappAria: 'व्हाट्सऐप पर सौम्या एंटरप्राइजेज से चैट करें'
   }
 };
